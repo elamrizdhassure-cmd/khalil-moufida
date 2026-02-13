@@ -1,0 +1,7 @@
+{
+  "name": "MathGenius AI Calculator",
+  "description": "A high-performance scientific calculator enhanced with Gemini AI for natural language problem solving and visual math recognition.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
